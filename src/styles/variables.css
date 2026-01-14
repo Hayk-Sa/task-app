@@ -1,0 +1,14 @@
+:root {
+    --container-width: 72rem;
+    --container-padding: 1.5rem;
+
+    --posts-gap-x: 30px;
+    --posts-gap-y: 3rem;
+
+    --header-height: auto;
+
+    --color-black: #000000;
+    --color-white: #ffffff;
+    --color-gray: #666666;
+    --color-light-gray: #f2f2f2;
+}
